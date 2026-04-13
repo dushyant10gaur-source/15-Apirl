@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aapka Premi 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #ffe6f2 0%, #ff6fb5 40%, #9c1760 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.page-card {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 780px);
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(12px);
+    padding: 28px 26px;
+    text-align: center;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 0;
+    font-weight: bold;
+    animation: glow 2s infinite alternate;
+    text-shadow: 0 0 15px rgba(255,255,255,0.9);
+}
+
+/* SONG CARD */
+.song {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 24px auto;
+    padding: 18px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.song img {
+    width: 90px;
+    height: 90px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.song-details {
+    flex: 1;
+}
+
+.song-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* BUTTONS */
+.song button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #ff1493;
+    color: white;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.song button:hover {
+    transform: scale(1.1);
+    background: #ff0066;
+}
+
+/* TEXT */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.text {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+    margin-bottom: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.text.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FINAL TEXT */
+.final {
+    font-size: 24px;
+    font-weight: bold;
+    animation: glow 2s infinite alternate;
+}
+
+/* NEXT BUTTON */
+.next-btn {
+    display: block;
+    width: fit-content;
+    margin: 40px auto;
+    padding: 15px 30px;
+    background: white;
+    color: #ff1493;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.next-btn:hover {
+    transform: translateY(-1px) scale(1.02);
+    background: #ffe4ec;
+}
+
+/* GLOW */
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 30px #ff1493, 0 0 50px #ff69b4; }
+}
+
+/* HEARTS */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-100vh); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .song {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="page-card">
+
+<div class="title">Aapka Premi 💗</div>
+
+<!-- SONG -->
+<div class="song">
+    <img src="assets/images/meintarahogaya.jpg" alt="Main Tera Ho Gaya cover">
+    <div class="song-details">
+        <div class="song-name">Main Tera Ho Gaya 🎶💖</div>
+
+        <audio id="song">
+            <source src="assets/songs/meintarahogaya.mp3">
+        </audio>
+
+        <button onclick="playSong()">Play ▶️</button>
+        <button onclick="pauseSong()">Pause ⏸️</button>
+    </div>
+</div>
+
+<!-- TEXT -->
+<div class="container">
+
+<div class="text">Today I want to tell you what I feel for you, what I imagine for you, what I dream for you, and what I have seen in my dreams. 🫠🫶🏻💗</div>
+
+<div class="text">Yes, I love you not for your body. I love your eyes, I love your hair, I love everything you love, and I love the way you speak... 🧕🏻🫶🏻🫠💗</div>
+
+<div class="text">I imagined a small future with you. I imagine meeting you, sitting in one place, eating ice cream together, being with you and that one cat 🫠 — a simple future with you ...🥺🫶🏻</div>
+
+<div class="text">My only goal is to meet you and say in front of you that I love you. I even dream about that 🤧...</div>
+
+<div class="text">Yes, I sometimes saw you in my dreams. It may sound like a joke, but I really dreamed of us sitting in the middle of a park and talking for hours... 💗🫶🤍</div>
+
+<div class="text">Yes, I dreamed that we were together 🤧🫶🏻</div>
+
+<div class="text">Yes, I imagine everything 😭</div>
+
+<div class="text final">I LOVE YOU ABEEHAA 💗🥺🫶🏻</div>
+
+</div>
+
+<!-- PAGE 4 BUTTON -->
+<a href="page4.html" class="next-btn">Page 4 💝</a>
+</div>
+
+<script>
+const texts = document.querySelectorAll('.text');
+
+function reveal() {
+    texts.forEach(text => {
+        const top = text.getBoundingClientRect().top;
+        if (top < window.innerHeight - 50) {
+            text.classList.add('show');
+        }
+    });
+}
+
+window.addEventListener('scroll', reveal);
+window.addEventListener('load', reveal);
+
+/* PLAY PAUSE */
+function playSong() {
+    document.getElementById("song").play();
+}
+
+function pauseSong() {
+    document.getElementById("song").pause();
+}
+
+/* HEARTS */
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random()*20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>

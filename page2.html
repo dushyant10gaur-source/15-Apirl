@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Moments 💕</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #ffe6f2 0%, #ff6fb5 40%, #9c1760 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.page-card {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 760px);
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(12px);
+    padding: 28px 26px;
+    text-align: center;
+}
+
+/* HEADING */
+h1 {
+    text-align: center;
+    margin: 20px;
+    font-size: 32px;
+    animation: glow 2s infinite alternate;
+    text-shadow: 0 0 15px rgba(255,255,255,0.9);
+}
+
+/* SONG CARD */
+.song {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 24px auto;
+    padding: 18px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* IMAGE */
+.song img {
+    width: 90px;
+    height: 90px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* DETAILS */
+.song-details {
+    flex: 1;
+}
+
+.song-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* BUTTONS */
+.song button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #ff1493;
+    color: white;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.song button:hover {
+    transform: scale(1.1);
+    background: #ff0066;
+}
+
+/* TEXT SECTION */
+.text-section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.text {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+    margin-bottom: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.text.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* NEXT BUTTON */
+.next-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: 40px auto;
+    padding: 15px 30px;
+    background: #ffffff;
+    color: #d21870;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.next-btn:hover {
+    transform: scale(1.1);
+    background: #ffe4ec;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .song {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .song img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .song-details {
+        margin-top: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="page-card">
+<h1>APKA PRAMI 💗🎶</h1>
+
+<!-- SINGLE SONG -->
+<div class="song">
+    <img src="assets/images/haareya.jpg" alt="Haarrya song cover">
+    
+    <div class="song-details">
+        <div class="song-name">Haarrya 🎶💖</div>
+
+        <audio id="song">
+            <source src="assets/songs/haareya.mp3">
+        </audio>
+
+        <button onclick="playSong()">Play ▶️</button>
+        <button onclick="pauseSong()">Pause ⏸️</button>
+    </div>
+</div>
+
+<!-- LOVE TEXT -->
+<div class="text-section">
+
+    <div class="text">Heeyyy ABEEHAA ☺️💗🎀</div>
+
+    <div class="text">Mujhe ishq karne se koi nahin rok sakta 🫠</div>
+
+    <div class="text">Even this distance cannot stop us ☺️</div>
+
+    <div class="text">I still love you and I will love you forever, until my last breath 🤧💗</div>
+
+    <div class="text">It has been almost 8 months and we are still together 🫂❤️</div>
+
+    <div class="text">Even distance can't stop us 😂</div>
+
+    <div class="text">I don't know how to express the feelings I have..!!!</div>
+
+    <div class="text">I still don't know why I love you so much, even with such a long distance between us 😂</div>
+
+    <div class="text">Kahan India, kahan Pakistan yaar 😂😂</div>
+
+    <div class="text">And anyway, the relationship between India and Pakistan is very different 😂</div>
+
+    <div class="text">Anyway, even distance can't stop us 😂❤️</div>
+
+    <div class="text">Our hearts still meet and we still love each other ☺️</div>
+
+    <div class="text">Yes, I do everything you like because I am totally in love with you 🥺🫶🏻</div>
+
+</div>
+
+<!-- NEXT PAGE -->
+<a href="page3.html" class="next-btn">Page 3 💝</a>
+</div>
+
+<script>
+function playSong() {
+    document.getElementById("song").play();
+}
+
+function pauseSong() {
+    document.getElementById("song").pause();
+}
+
+/* SCROLL ANIMATION */
+const texts = document.querySelectorAll('.text');
+
+function revealText() {
+    texts.forEach(text => {
+        const top = text.getBoundingClientRect().top;
+        if (top < window.innerHeight - 50) {
+            text.classList.add('show');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealText);
+window.addEventListener('load', revealText);
+</script>
+
+</body>
+</html>

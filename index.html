@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ffc0cb, #ff69b4, #ff1493);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            margin: auto;
+            padding: 30px 24px 40px;
+            max-width: 520px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 32px;
+            box-shadow: 0 28px 70px rgba(0, 0, 0, 0.18);
+            backdrop-filter: blur(14px);
+            text-align: center;
+        }
+
+        video {
+            width: min(90vw, 320px);
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0px 10px 30px rgba(255, 105, 180, 0.6);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        h1 {
+            font-size: 42px;
+            color: white;
+            margin-top: 20px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff; }
+            to { text-shadow: 0 0 25px #ff1493, 0 0 40px #ff69b4; }
+        }
+
+        .password-box {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 25px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            width: min(90vw, 260px);
+            max-width: 100%;
+            text-align: center;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 999px;
+            background: #ffffff;
+            color: #d21870;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        button:hover {
+            background: #ffe4f3;
+            transform: translateY(-1px) scale(1.02);
+        }
+
+        .error {
+            color: #fff;
+            margin-top: 10px;
+            display: none;
+            background: rgba(255, 0, 0, 0.3);
+            padding: 8px;
+            border-radius: 10px;
+            max-width: 90vw;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .password-box {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            button {
+                width: 100%;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- VIDEO -->
+        <video autoplay loop controls>
+     <source src="assets/vidio/heelloo.mp4" type="video/mp4">
+        </video>
+
+        <!-- TEXT -->
+        <h1>Hello 😽💖</h1>
+
+        <!-- PASSWORD -->
+        <div class="password-box">
+            <input type="password" id="password" placeholder="Enter Password 💕">
+            <button onclick="checkPassword()">Enter</button>
+            <div class="error" id="error">Wrong Password 😢</div>
+        </div>
+    </div>
+
+    <script>
+        function checkPassword() {
+            let pass = document.getElementById("password").value;
+            if(pass === "18.02") {
+                window.location.href = "page2.html";
+            } else {
+                document.getElementById("error").style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>

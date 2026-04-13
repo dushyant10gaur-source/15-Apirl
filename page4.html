@@ -1,0 +1,213 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise Page 4 💝</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: radial-gradient(circle at top, #ffe6f2 0%, #ff6fb5 40%, #9c1760 100%);
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .card {
+            position: relative;
+            z-index: 1;
+            max-width: 560px;
+            width: 100%;
+            padding: 32px 28px;
+            border-radius: 28px;
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+            text-align: center;
+            backdrop-filter: blur(12px);
+        }
+
+        h1 {
+            font-size: clamp(2.4rem, 5vw, 3.4rem);
+            margin: 0 0 14px;
+            line-height: 1.05;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.65);
+        }
+
+        p {
+            margin: 0 auto 24px;
+            max-width: 520px;
+            line-height: 1.75;
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 1rem;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 24px;
+            border-radius: 999px;
+            border: none;
+            background: #ffffff;
+            color: #d21870;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-1px) scale(1.02);
+            background: #ffe4f3;
+        }
+
+        .song {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin: 24px auto;
+            padding: 18px;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            max-width: 100%;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .song img {
+            width: 110px;
+            height: 110px;
+            border-radius: 18px;
+            object-fit: cover;
+            box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+        }
+
+        .song-details {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .song-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .song button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 22px;
+            background: #ffffff;
+            color: #d21870;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-bottom: 8px;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .song button:hover {
+            transform: scale(1.03);
+            background: #ffe4f3;
+        }
+
+        .small {
+            margin-top: 18px;
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 0.95rem;
+        }
+
+        .heart {
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            font-size: 22px;
+            opacity: 0;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translate3d(0, 0, 0) scale(0.7); opacity: 0; }
+            10% { opacity: 1; }
+            100% { transform: translate3d(-40px, -140vh, 0) scale(1.25); opacity: 0; }
+        }
+
+        @media (max-width: 520px) {
+            .card {
+                padding: 24px 18px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Just a little Shyari</h1>
+        <div class="message">
+            <p>Fir mujhe 🫠 !!</p>
+            <p>"Tere siwa, Tere jaisa, Teri Tarha, Teri jagah aur koi bhi nhi chahiye!!! 🫶🥺</p>
+            <p>Nahi chahiye mujhe koi teri tarha mujhe naam se pukary, Nahi chahiye mujhe teri jagah koi aur bhi jo mujh pr apna haq. jataye, 🤍🫠🌙</p>
+            <p>Chahiye toh mujhe tu..Sirf tu aur koi nahi, Chahiye toh mujhe sirf tera pyar, Teri khushboo, 💗🫂</p>
+            <p>Tera ehsaas, Teri hasi, Teri har khushi, Tere gham, Tere aansu, Tere saare dukh... Aur iske siwa mujhe Tere jaisa, Teri tarha, Teri jagah, Tere bagair aur kuch bhi nahi chahiye!!!" 
+                🫂💗🌙🫠🤍🥺🫶</p>
+        </div>
+        <div class="song">
+            <img src="assets/Images/nazmnazm.jpg" alt="Nazm Nazm cover">
+            <div class="song-details">
+                <div class="song-name">Nazm Nazm 🎶</div>
+                <audio id="song">
+                    <source src="assets/songs/nazmnazm.mp3" type="audio/mpeg">
+                </audio>
+                <button onclick="playSong()">Play ▶️</button>
+                <button onclick="pauseSong()">Pause ⏸️</button>
+            </div>
+        </div>
+        <div class="buttons">
+            <a href="page5.html" class="button">Page 5</a>
+        </div>
+    </div>
+
+    <script>
+        function playSong() {
+            document.getElementById('song').play();
+        }
+
+        function pauseSong() {
+            document.getElementById('song').pause();
+        }
+
+        const colors = ['#fff', '#ffd4eb', '#ffb0d3', '#ff80c6'];
+        for (let i = 0; i < 16; i++) {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = '💗';
+            heart.style.left = `${Math.random() * 100}vw`;
+            heart.style.fontSize = `${Math.random() * 18 + 18}px`;
+            heart.style.animationDuration = `${4 + Math.random() * 4}s`;
+            heart.style.animationDelay = `${-Math.random() * 6}s`;
+            heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+            heart.style.transform = `translateX(${Math.random() * 40 - 20}px)`;
+            document.body.appendChild(heart);
+        }
+    </script>
+</body>
+</html>
